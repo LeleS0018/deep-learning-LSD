@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+plotly
+nilearn
+nibabel
+statsmodels
+networkx
+altair
