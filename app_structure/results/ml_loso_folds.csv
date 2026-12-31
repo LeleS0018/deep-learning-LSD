@@ -1,0 +1,241 @@
+Modality,Model,Fold,Subject,Accuracy
+Network (7x7),Logistic Regression,1,sub-001,1.0
+Network (7x7),Logistic Regression,2,sub-002,1.0
+Network (7x7),Logistic Regression,3,sub-003,1.0
+Network (7x7),Logistic Regression,4,sub-004,1.0
+Network (7x7),Logistic Regression,5,sub-006,0.5
+Network (7x7),Logistic Regression,6,sub-009,0.5
+Network (7x7),Logistic Regression,7,sub-010,0.5
+Network (7x7),Logistic Regression,8,sub-011,0.5
+Network (7x7),Logistic Regression,9,sub-012,0.5
+Network (7x7),Logistic Regression,10,sub-013,0.5
+Network (7x7),Logistic Regression,11,sub-015,1.0
+Network (7x7),Logistic Regression,12,sub-017,1.0
+Network (7x7),Logistic Regression,13,sub-018,0.0
+Network (7x7),Logistic Regression,14,sub-019,1.0
+Network (7x7),Logistic Regression,15,sub-020,1.0
+Network (7x7),SVM,1,sub-001,1.0
+Network (7x7),SVM,2,sub-002,1.0
+Network (7x7),SVM,3,sub-003,1.0
+Network (7x7),SVM,4,sub-004,1.0
+Network (7x7),SVM,5,sub-006,0.5
+Network (7x7),SVM,6,sub-009,0.5
+Network (7x7),SVM,7,sub-010,0.5
+Network (7x7),SVM,8,sub-011,0.5
+Network (7x7),SVM,9,sub-012,0.0
+Network (7x7),SVM,10,sub-013,0.5
+Network (7x7),SVM,11,sub-015,1.0
+Network (7x7),SVM,12,sub-017,0.5
+Network (7x7),SVM,13,sub-018,0.0
+Network (7x7),SVM,14,sub-019,1.0
+Network (7x7),SVM,15,sub-020,1.0
+Network (7x7),Random Forest,1,sub-001,1.0
+Network (7x7),Random Forest,2,sub-002,1.0
+Network (7x7),Random Forest,3,sub-003,1.0
+Network (7x7),Random Forest,4,sub-004,1.0
+Network (7x7),Random Forest,5,sub-006,0.5
+Network (7x7),Random Forest,6,sub-009,0.5
+Network (7x7),Random Forest,7,sub-010,0.5
+Network (7x7),Random Forest,8,sub-011,0.5
+Network (7x7),Random Forest,9,sub-012,1.0
+Network (7x7),Random Forest,10,sub-013,0.5
+Network (7x7),Random Forest,11,sub-015,1.0
+Network (7x7),Random Forest,12,sub-017,1.0
+Network (7x7),Random Forest,13,sub-018,0.5
+Network (7x7),Random Forest,14,sub-019,1.0
+Network (7x7),Random Forest,15,sub-020,0.5
+Network (7x7),KNN,1,sub-001,1.0
+Network (7x7),KNN,2,sub-002,0.0
+Network (7x7),KNN,3,sub-003,1.0
+Network (7x7),KNN,4,sub-004,1.0
+Network (7x7),KNN,5,sub-006,0.5
+Network (7x7),KNN,6,sub-009,0.5
+Network (7x7),KNN,7,sub-010,0.5
+Network (7x7),KNN,8,sub-011,0.5
+Network (7x7),KNN,9,sub-012,1.0
+Network (7x7),KNN,10,sub-013,0.5
+Network (7x7),KNN,11,sub-015,1.0
+Network (7x7),KNN,12,sub-017,1.0
+Network (7x7),KNN,13,sub-018,0.0
+Network (7x7),KNN,14,sub-019,1.0
+Network (7x7),KNN,15,sub-020,1.0
+Schaefer 100,Logistic Regression,1,sub-001,1.0
+Schaefer 100,Logistic Regression,2,sub-002,1.0
+Schaefer 100,Logistic Regression,3,sub-003,1.0
+Schaefer 100,Logistic Regression,4,sub-004,1.0
+Schaefer 100,Logistic Regression,5,sub-006,1.0
+Schaefer 100,Logistic Regression,6,sub-009,0.5
+Schaefer 100,Logistic Regression,7,sub-010,0.5
+Schaefer 100,Logistic Regression,8,sub-011,0.5
+Schaefer 100,Logistic Regression,9,sub-012,1.0
+Schaefer 100,Logistic Regression,10,sub-013,1.0
+Schaefer 100,Logistic Regression,11,sub-015,0.5
+Schaefer 100,Logistic Regression,12,sub-017,1.0
+Schaefer 100,Logistic Regression,13,sub-018,1.0
+Schaefer 100,Logistic Regression,14,sub-019,1.0
+Schaefer 100,Logistic Regression,15,sub-020,0.5
+Schaefer 100,SVM,1,sub-001,1.0
+Schaefer 100,SVM,2,sub-002,1.0
+Schaefer 100,SVM,3,sub-003,1.0
+Schaefer 100,SVM,4,sub-004,1.0
+Schaefer 100,SVM,5,sub-006,1.0
+Schaefer 100,SVM,6,sub-009,0.5
+Schaefer 100,SVM,7,sub-010,0.5
+Schaefer 100,SVM,8,sub-011,0.5
+Schaefer 100,SVM,9,sub-012,1.0
+Schaefer 100,SVM,10,sub-013,1.0
+Schaefer 100,SVM,11,sub-015,0.5
+Schaefer 100,SVM,12,sub-017,1.0
+Schaefer 100,SVM,13,sub-018,1.0
+Schaefer 100,SVM,14,sub-019,1.0
+Schaefer 100,SVM,15,sub-020,0.5
+Schaefer 100,Random Forest,1,sub-001,1.0
+Schaefer 100,Random Forest,2,sub-002,1.0
+Schaefer 100,Random Forest,3,sub-003,1.0
+Schaefer 100,Random Forest,4,sub-004,1.0
+Schaefer 100,Random Forest,5,sub-006,1.0
+Schaefer 100,Random Forest,6,sub-009,0.5
+Schaefer 100,Random Forest,7,sub-010,1.0
+Schaefer 100,Random Forest,8,sub-011,0.5
+Schaefer 100,Random Forest,9,sub-012,1.0
+Schaefer 100,Random Forest,10,sub-013,1.0
+Schaefer 100,Random Forest,11,sub-015,0.5
+Schaefer 100,Random Forest,12,sub-017,1.0
+Schaefer 100,Random Forest,13,sub-018,1.0
+Schaefer 100,Random Forest,14,sub-019,1.0
+Schaefer 100,Random Forest,15,sub-020,0.0
+Schaefer 100,KNN,1,sub-001,1.0
+Schaefer 100,KNN,2,sub-002,1.0
+Schaefer 100,KNN,3,sub-003,1.0
+Schaefer 100,KNN,4,sub-004,1.0
+Schaefer 100,KNN,5,sub-006,1.0
+Schaefer 100,KNN,6,sub-009,0.5
+Schaefer 100,KNN,7,sub-010,1.0
+Schaefer 100,KNN,8,sub-011,0.5
+Schaefer 100,KNN,9,sub-012,1.0
+Schaefer 100,KNN,10,sub-013,1.0
+Schaefer 100,KNN,11,sub-015,0.5
+Schaefer 100,KNN,12,sub-017,1.0
+Schaefer 100,KNN,13,sub-018,1.0
+Schaefer 100,KNN,14,sub-019,1.0
+Schaefer 100,KNN,15,sub-020,0.5
+Schaefer 400,Logistic Regression,1,sub-001,1.0
+Schaefer 400,Logistic Regression,2,sub-002,1.0
+Schaefer 400,Logistic Regression,3,sub-003,1.0
+Schaefer 400,Logistic Regression,4,sub-004,1.0
+Schaefer 400,Logistic Regression,5,sub-006,1.0
+Schaefer 400,Logistic Regression,6,sub-009,0.5
+Schaefer 400,Logistic Regression,7,sub-010,0.5
+Schaefer 400,Logistic Regression,8,sub-011,0.5
+Schaefer 400,Logistic Regression,9,sub-012,1.0
+Schaefer 400,Logistic Regression,10,sub-013,1.0
+Schaefer 400,Logistic Regression,11,sub-015,0.5
+Schaefer 400,Logistic Regression,12,sub-017,1.0
+Schaefer 400,Logistic Regression,13,sub-018,1.0
+Schaefer 400,Logistic Regression,14,sub-019,1.0
+Schaefer 400,Logistic Regression,15,sub-020,0.0
+Schaefer 400,SVM,1,sub-001,1.0
+Schaefer 400,SVM,2,sub-002,0.5
+Schaefer 400,SVM,3,sub-003,1.0
+Schaefer 400,SVM,4,sub-004,1.0
+Schaefer 400,SVM,5,sub-006,1.0
+Schaefer 400,SVM,6,sub-009,0.5
+Schaefer 400,SVM,7,sub-010,0.5
+Schaefer 400,SVM,8,sub-011,0.5
+Schaefer 400,SVM,9,sub-012,1.0
+Schaefer 400,SVM,10,sub-013,1.0
+Schaefer 400,SVM,11,sub-015,0.5
+Schaefer 400,SVM,12,sub-017,1.0
+Schaefer 400,SVM,13,sub-018,1.0
+Schaefer 400,SVM,14,sub-019,1.0
+Schaefer 400,SVM,15,sub-020,0.0
+Schaefer 400,Random Forest,1,sub-001,1.0
+Schaefer 400,Random Forest,2,sub-002,1.0
+Schaefer 400,Random Forest,3,sub-003,1.0
+Schaefer 400,Random Forest,4,sub-004,0.5
+Schaefer 400,Random Forest,5,sub-006,1.0
+Schaefer 400,Random Forest,6,sub-009,0.5
+Schaefer 400,Random Forest,7,sub-010,0.5
+Schaefer 400,Random Forest,8,sub-011,1.0
+Schaefer 400,Random Forest,9,sub-012,1.0
+Schaefer 400,Random Forest,10,sub-013,0.5
+Schaefer 400,Random Forest,11,sub-015,0.5
+Schaefer 400,Random Forest,12,sub-017,1.0
+Schaefer 400,Random Forest,13,sub-018,1.0
+Schaefer 400,Random Forest,14,sub-019,1.0
+Schaefer 400,Random Forest,15,sub-020,0.5
+Schaefer 400,KNN,1,sub-001,1.0
+Schaefer 400,KNN,2,sub-002,1.0
+Schaefer 400,KNN,3,sub-003,0.5
+Schaefer 400,KNN,4,sub-004,1.0
+Schaefer 400,KNN,5,sub-006,1.0
+Schaefer 400,KNN,6,sub-009,0.5
+Schaefer 400,KNN,7,sub-010,0.5
+Schaefer 400,KNN,8,sub-011,0.5
+Schaefer 400,KNN,9,sub-012,0.5
+Schaefer 400,KNN,10,sub-013,0.5
+Schaefer 400,KNN,11,sub-015,0.5
+Schaefer 400,KNN,12,sub-017,1.0
+Schaefer 400,KNN,13,sub-018,0.5
+Schaefer 400,KNN,14,sub-019,0.5
+Schaefer 400,KNN,15,sub-020,0.0
+Raw Time Series,Logistic Regression,1,sub-001,1.0
+Raw Time Series,Logistic Regression,2,sub-002,1.0
+Raw Time Series,Logistic Regression,3,sub-003,0.5
+Raw Time Series,Logistic Regression,4,sub-004,0.5
+Raw Time Series,Logistic Regression,5,sub-006,0.5
+Raw Time Series,Logistic Regression,6,sub-009,0.5
+Raw Time Series,Logistic Regression,7,sub-010,1.0
+Raw Time Series,Logistic Regression,8,sub-011,0.0
+Raw Time Series,Logistic Regression,9,sub-012,1.0
+Raw Time Series,Logistic Regression,10,sub-013,0.5
+Raw Time Series,Logistic Regression,11,sub-015,0.5
+Raw Time Series,Logistic Regression,12,sub-017,0.0
+Raw Time Series,Logistic Regression,13,sub-018,0.5
+Raw Time Series,Logistic Regression,14,sub-019,0.5
+Raw Time Series,Logistic Regression,15,sub-020,0.0
+Raw Time Series,SVM,1,sub-001,1.0
+Raw Time Series,SVM,2,sub-002,0.5
+Raw Time Series,SVM,3,sub-003,0.5
+Raw Time Series,SVM,4,sub-004,0.5
+Raw Time Series,SVM,5,sub-006,0.5
+Raw Time Series,SVM,6,sub-009,0.5
+Raw Time Series,SVM,7,sub-010,1.0
+Raw Time Series,SVM,8,sub-011,0.5
+Raw Time Series,SVM,9,sub-012,0.5
+Raw Time Series,SVM,10,sub-013,0.5
+Raw Time Series,SVM,11,sub-015,0.5
+Raw Time Series,SVM,12,sub-017,0.0
+Raw Time Series,SVM,13,sub-018,1.0
+Raw Time Series,SVM,14,sub-019,0.5
+Raw Time Series,SVM,15,sub-020,0.0
+Raw Time Series,Random Forest,1,sub-001,1.0
+Raw Time Series,Random Forest,2,sub-002,0.5
+Raw Time Series,Random Forest,3,sub-003,1.0
+Raw Time Series,Random Forest,4,sub-004,1.0
+Raw Time Series,Random Forest,5,sub-006,0.0
+Raw Time Series,Random Forest,6,sub-009,0.5
+Raw Time Series,Random Forest,7,sub-010,1.0
+Raw Time Series,Random Forest,8,sub-011,0.5
+Raw Time Series,Random Forest,9,sub-012,1.0
+Raw Time Series,Random Forest,10,sub-013,0.5
+Raw Time Series,Random Forest,11,sub-015,0.5
+Raw Time Series,Random Forest,12,sub-017,0.5
+Raw Time Series,Random Forest,13,sub-018,0.5
+Raw Time Series,Random Forest,14,sub-019,0.5
+Raw Time Series,Random Forest,15,sub-020,0.5
+Raw Time Series,KNN,1,sub-001,0.0
+Raw Time Series,KNN,2,sub-002,0.5
+Raw Time Series,KNN,3,sub-003,0.5
+Raw Time Series,KNN,4,sub-004,1.0
+Raw Time Series,KNN,5,sub-006,0.5
+Raw Time Series,KNN,6,sub-009,0.5
+Raw Time Series,KNN,7,sub-010,0.5
+Raw Time Series,KNN,8,sub-011,0.5
+Raw Time Series,KNN,9,sub-012,1.0
+Raw Time Series,KNN,10,sub-013,0.5
+Raw Time Series,KNN,11,sub-015,0.5
+Raw Time Series,KNN,12,sub-017,0.5
+Raw Time Series,KNN,13,sub-018,0.5
+Raw Time Series,KNN,14,sub-019,0.5
+Raw Time Series,KNN,15,sub-020,0.5

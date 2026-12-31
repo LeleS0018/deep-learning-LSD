@@ -1,0 +1,481 @@
+Modality,Model,Subject,True label,Predicted label,LSD probability
+Network (7x7),Logistic Regression,sub-001,0,0,0.12395822256803513
+Network (7x7),Logistic Regression,sub-001,1,1,0.9278422594070435
+Network (7x7),Logistic Regression,sub-002,0,0,0.3472081422805786
+Network (7x7),Logistic Regression,sub-002,1,1,0.9090433120727539
+Network (7x7),Logistic Regression,sub-003,0,0,0.13356035947799683
+Network (7x7),Logistic Regression,sub-003,1,1,0.7131799459457397
+Network (7x7),Logistic Regression,sub-004,0,0,0.08027379959821701
+Network (7x7),Logistic Regression,sub-004,1,1,0.9121465086936951
+Network (7x7),Logistic Regression,sub-006,0,1,0.8681919574737549
+Network (7x7),Logistic Regression,sub-006,1,1,0.9960561990737915
+Network (7x7),Logistic Regression,sub-009,0,0,0.048135265707969666
+Network (7x7),Logistic Regression,sub-009,1,0,0.14039064943790436
+Network (7x7),Logistic Regression,sub-010,0,1,0.7415125370025635
+Network (7x7),Logistic Regression,sub-010,1,1,0.9618415832519531
+Network (7x7),Logistic Regression,sub-011,0,0,0.07770475745201111
+Network (7x7),Logistic Regression,sub-011,1,0,0.1458108276128769
+Network (7x7),Logistic Regression,sub-012,0,1,0.8215293884277344
+Network (7x7),Logistic Regression,sub-012,1,1,0.5156294107437134
+Network (7x7),Logistic Regression,sub-013,0,0,0.10756947100162506
+Network (7x7),Logistic Regression,sub-013,1,0,0.14655369520187378
+Network (7x7),Logistic Regression,sub-015,0,0,0.07785350829362869
+Network (7x7),Logistic Regression,sub-015,1,1,0.7667800188064575
+Network (7x7),Logistic Regression,sub-017,0,0,0.3367097079753876
+Network (7x7),Logistic Regression,sub-017,1,1,0.8245593309402466
+Network (7x7),Logistic Regression,sub-018,0,1,0.5313988924026489
+Network (7x7),Logistic Regression,sub-018,1,0,0.2734375298023224
+Network (7x7),Logistic Regression,sub-019,0,0,0.09159696102142334
+Network (7x7),Logistic Regression,sub-019,1,1,0.9856481552124023
+Network (7x7),Logistic Regression,sub-020,0,0,0.3295871913433075
+Network (7x7),Logistic Regression,sub-020,1,1,0.9521668553352356
+Network (7x7),SVM,sub-001,0,0,0.44579865383119094
+Network (7x7),SVM,sub-001,1,1,0.5
+Network (7x7),SVM,sub-002,0,0,0.42224287275084244
+Network (7x7),SVM,sub-002,1,1,0.5305319620710052
+Network (7x7),SVM,sub-003,0,0,0.46953238002335923
+Network (7x7),SVM,sub-003,1,1,0.5114476971624354
+Network (7x7),SVM,sub-004,0,0,0.39546437016185937
+Network (7x7),SVM,sub-004,1,1,0.5359903709950804
+Network (7x7),SVM,sub-006,0,1,0.6560970132535655
+Network (7x7),SVM,sub-006,1,1,0.7733461030588473
+Network (7x7),SVM,sub-009,0,0,0.3557214459405291
+Network (7x7),SVM,sub-009,1,0,0.41259241894014753
+Network (7x7),SVM,sub-010,0,1,0.5250636248291171
+Network (7x7),SVM,sub-010,1,1,0.6267169562792093
+Network (7x7),SVM,sub-011,0,0,0.37786274006572645
+Network (7x7),SVM,sub-011,1,0,0.4214086415538355
+Network (7x7),SVM,sub-012,0,1,0.6456067024438742
+Network (7x7),SVM,sub-012,1,0,0.47873446843041384
+Network (7x7),SVM,sub-013,0,0,0.41987179349763726
+Network (7x7),SVM,sub-013,1,0,0.453678748344291
+Network (7x7),SVM,sub-015,0,0,0.43560267922410967
+Network (7x7),SVM,sub-015,1,1,0.5330501554459696
+Network (7x7),SVM,sub-017,0,1,0.5209425850987479
+Network (7x7),SVM,sub-017,1,1,0.6171981185552491
+Network (7x7),SVM,sub-018,0,1,0.580158326562207
+Network (7x7),SVM,sub-018,1,0,0.4156239834339019
+Network (7x7),SVM,sub-019,0,0,0.4425712737611009
+Network (7x7),SVM,sub-019,1,1,0.6021093779540965
+Network (7x7),SVM,sub-020,0,0,0.4638421053547846
+Network (7x7),SVM,sub-020,1,1,0.618700378433112
+Network (7x7),Random Forest,sub-001,0,0,0.37666666666666665
+Network (7x7),Random Forest,sub-001,1,1,0.8766666666666667
+Network (7x7),Random Forest,sub-002,0,0,0.42333333333333334
+Network (7x7),Random Forest,sub-002,1,1,0.75
+Network (7x7),Random Forest,sub-003,0,0,0.3466666666666667
+Network (7x7),Random Forest,sub-003,1,1,0.6033333333333334
+Network (7x7),Random Forest,sub-004,0,0,0.18
+Network (7x7),Random Forest,sub-004,1,1,0.7166666666666667
+Network (7x7),Random Forest,sub-006,0,1,0.6966666666666667
+Network (7x7),Random Forest,sub-006,1,1,0.7266666666666667
+Network (7x7),Random Forest,sub-009,0,0,0.44666666666666666
+Network (7x7),Random Forest,sub-009,1,0,0.28
+Network (7x7),Random Forest,sub-010,0,1,0.63
+Network (7x7),Random Forest,sub-010,1,1,0.6966666666666667
+Network (7x7),Random Forest,sub-011,0,0,0.3566666666666667
+Network (7x7),Random Forest,sub-011,1,0,0.18666666666666668
+Network (7x7),Random Forest,sub-012,0,0,0.36666666666666664
+Network (7x7),Random Forest,sub-012,1,1,0.6166666666666667
+Network (7x7),Random Forest,sub-013,0,0,0.34
+Network (7x7),Random Forest,sub-013,1,0,0.20666666666666667
+Network (7x7),Random Forest,sub-015,0,0,0.2966666666666667
+Network (7x7),Random Forest,sub-015,1,1,0.5766666666666667
+Network (7x7),Random Forest,sub-017,0,0,0.42
+Network (7x7),Random Forest,sub-017,1,1,0.7466666666666667
+Network (7x7),Random Forest,sub-018,0,0,0.37
+Network (7x7),Random Forest,sub-018,1,0,0.18
+Network (7x7),Random Forest,sub-019,0,0,0.27666666666666667
+Network (7x7),Random Forest,sub-019,1,1,0.84
+Network (7x7),Random Forest,sub-020,0,1,0.51
+Network (7x7),Random Forest,sub-020,1,1,0.8033333333333333
+Network (7x7),KNN,sub-001,0,0,0.2
+Network (7x7),KNN,sub-001,1,1,0.8
+Network (7x7),KNN,sub-002,0,1,0.6
+Network (7x7),KNN,sub-002,1,0,0.4
+Network (7x7),KNN,sub-003,0,0,0.2
+Network (7x7),KNN,sub-003,1,1,0.8
+Network (7x7),KNN,sub-004,0,0,0.2
+Network (7x7),KNN,sub-004,1,1,0.6
+Network (7x7),KNN,sub-006,0,1,0.8
+Network (7x7),KNN,sub-006,1,1,0.6
+Network (7x7),KNN,sub-009,0,0,0.4
+Network (7x7),KNN,sub-009,1,0,0.2
+Network (7x7),KNN,sub-010,0,0,0.4
+Network (7x7),KNN,sub-010,1,0,0.4
+Network (7x7),KNN,sub-011,0,0,0.4
+Network (7x7),KNN,sub-011,1,0,0.4
+Network (7x7),KNN,sub-012,0,0,0.4
+Network (7x7),KNN,sub-012,1,1,0.6
+Network (7x7),KNN,sub-013,0,0,0.2
+Network (7x7),KNN,sub-013,1,0,0.4
+Network (7x7),KNN,sub-015,0,0,0.2
+Network (7x7),KNN,sub-015,1,1,0.8
+Network (7x7),KNN,sub-017,0,0,0.4
+Network (7x7),KNN,sub-017,1,1,0.6
+Network (7x7),KNN,sub-018,0,1,0.6
+Network (7x7),KNN,sub-018,1,0,0.2
+Network (7x7),KNN,sub-019,0,0,0.4
+Network (7x7),KNN,sub-019,1,1,1.0
+Network (7x7),KNN,sub-020,0,0,0.4
+Network (7x7),KNN,sub-020,1,1,0.8
+Schaefer 100,Logistic Regression,sub-001,0,0,5.337244601832936e-06
+Schaefer 100,Logistic Regression,sub-001,1,1,0.9997323155403137
+Schaefer 100,Logistic Regression,sub-002,0,0,1.8583408746053465e-05
+Schaefer 100,Logistic Regression,sub-002,1,1,0.9642743468284607
+Schaefer 100,Logistic Regression,sub-003,0,0,0.16300442814826965
+Schaefer 100,Logistic Regression,sub-003,1,1,0.9995710253715515
+Schaefer 100,Logistic Regression,sub-004,0,0,0.0018774905474856496
+Schaefer 100,Logistic Regression,sub-004,1,1,0.9945336580276489
+Schaefer 100,Logistic Regression,sub-006,0,0,1.2093156328774057e-05
+Schaefer 100,Logistic Regression,sub-006,1,1,0.9670690298080444
+Schaefer 100,Logistic Regression,sub-009,0,0,4.0197043915668473e-08
+Schaefer 100,Logistic Regression,sub-009,1,0,0.005583005491644144
+Schaefer 100,Logistic Regression,sub-010,0,1,0.7850064635276794
+Schaefer 100,Logistic Regression,sub-010,1,1,0.9999997615814209
+Schaefer 100,Logistic Regression,sub-011,0,0,0.005950894206762314
+Schaefer 100,Logistic Regression,sub-011,1,0,0.2705150246620178
+Schaefer 100,Logistic Regression,sub-012,0,0,0.01356350164860487
+Schaefer 100,Logistic Regression,sub-012,1,1,0.9865408539772034
+Schaefer 100,Logistic Regression,sub-013,0,0,0.07294189184904099
+Schaefer 100,Logistic Regression,sub-013,1,1,0.9980748891830444
+Schaefer 100,Logistic Regression,sub-015,0,1,0.9999243021011353
+Schaefer 100,Logistic Regression,sub-015,1,1,1.0
+Schaefer 100,Logistic Regression,sub-017,0,0,0.05333242192864418
+Schaefer 100,Logistic Regression,sub-017,1,1,1.0
+Schaefer 100,Logistic Regression,sub-018,0,0,0.0067357695661485195
+Schaefer 100,Logistic Regression,sub-018,1,1,0.9197292923927307
+Schaefer 100,Logistic Regression,sub-019,0,0,0.00035952014150097966
+Schaefer 100,Logistic Regression,sub-019,1,1,1.0
+Schaefer 100,Logistic Regression,sub-020,0,0,0.1522587090730667
+Schaefer 100,Logistic Regression,sub-020,1,0,0.41052955389022827
+Schaefer 100,SVM,sub-001,0,0,0.43831955946326384
+Schaefer 100,SVM,sub-001,1,1,0.5232545343234999
+Schaefer 100,SVM,sub-002,0,0,0.4683443315111728
+Schaefer 100,SVM,sub-002,1,1,0.5073025250614158
+Schaefer 100,SVM,sub-003,0,0,0.3186671715178294
+Schaefer 100,SVM,sub-003,1,1,0.7269472164487073
+Schaefer 100,SVM,sub-004,0,0,0.20383595033503826
+Schaefer 100,SVM,sub-004,1,1,0.6596709995428539
+Schaefer 100,SVM,sub-006,0,0,0.2714950204177258
+Schaefer 100,SVM,sub-006,1,1,0.5225662841320521
+Schaefer 100,SVM,sub-009,0,0,0.05775667923000907
+Schaefer 100,SVM,sub-009,1,0,0.35116123046115133
+Schaefer 100,SVM,sub-010,0,1,0.4898276130736155
+Schaefer 100,SVM,sub-010,1,1,0.8436414130994337
+Schaefer 100,SVM,sub-011,0,0,0.23300083086669204
+Schaefer 100,SVM,sub-011,1,0,0.4135476016572124
+Schaefer 100,SVM,sub-012,0,0,0.3062231837952851
+Schaefer 100,SVM,sub-012,1,1,0.6597172226340844
+Schaefer 100,SVM,sub-013,0,0,0.46647781077205697
+Schaefer 100,SVM,sub-013,1,1,0.6848866380220854
+Schaefer 100,SVM,sub-015,0,1,0.8015326581052103
+Schaefer 100,SVM,sub-015,1,1,0.970921202089653
+Schaefer 100,SVM,sub-017,0,0,0.3320137549911138
+Schaefer 100,SVM,sub-017,1,1,0.9732602974090715
+Schaefer 100,SVM,sub-018,0,0,0.3120296449082861
+Schaefer 100,SVM,sub-018,1,1,0.625071874796555
+Schaefer 100,SVM,sub-019,0,0,0.3136831446808515
+Schaefer 100,SVM,sub-019,1,1,0.9665491655672201
+Schaefer 100,SVM,sub-020,0,0,0.44755657454931613
+Schaefer 100,SVM,sub-020,1,0,0.5247324836541262
+Schaefer 100,Random Forest,sub-001,0,0,0.3333333333333333
+Schaefer 100,Random Forest,sub-001,1,1,0.6833333333333333
+Schaefer 100,Random Forest,sub-002,0,0,0.3333333333333333
+Schaefer 100,Random Forest,sub-002,1,1,0.55
+Schaefer 100,Random Forest,sub-003,0,0,0.4766666666666667
+Schaefer 100,Random Forest,sub-003,1,1,0.6366666666666667
+Schaefer 100,Random Forest,sub-004,0,0,0.38666666666666666
+Schaefer 100,Random Forest,sub-004,1,1,0.6066666666666667
+Schaefer 100,Random Forest,sub-006,0,0,0.43
+Schaefer 100,Random Forest,sub-006,1,1,0.65
+Schaefer 100,Random Forest,sub-009,0,0,0.22
+Schaefer 100,Random Forest,sub-009,1,0,0.31333333333333335
+Schaefer 100,Random Forest,sub-010,0,0,0.41
+Schaefer 100,Random Forest,sub-010,1,1,0.6466666666666666
+Schaefer 100,Random Forest,sub-011,0,0,0.37
+Schaefer 100,Random Forest,sub-011,1,0,0.4266666666666667
+Schaefer 100,Random Forest,sub-012,0,0,0.39
+Schaefer 100,Random Forest,sub-012,1,1,0.57
+Schaefer 100,Random Forest,sub-013,0,0,0.3933333333333333
+Schaefer 100,Random Forest,sub-013,1,1,0.6166666666666667
+Schaefer 100,Random Forest,sub-015,0,1,0.5266666666666666
+Schaefer 100,Random Forest,sub-015,1,1,0.7666666666666667
+Schaefer 100,Random Forest,sub-017,0,0,0.39666666666666667
+Schaefer 100,Random Forest,sub-017,1,1,0.68
+Schaefer 100,Random Forest,sub-018,0,0,0.4
+Schaefer 100,Random Forest,sub-018,1,1,0.53
+Schaefer 100,Random Forest,sub-019,0,0,0.4
+Schaefer 100,Random Forest,sub-019,1,1,0.7166666666666667
+Schaefer 100,Random Forest,sub-020,0,1,0.53
+Schaefer 100,Random Forest,sub-020,1,0,0.44
+Schaefer 100,KNN,sub-001,0,0,0.4
+Schaefer 100,KNN,sub-001,1,1,1.0
+Schaefer 100,KNN,sub-002,0,0,0.2
+Schaefer 100,KNN,sub-002,1,1,0.6
+Schaefer 100,KNN,sub-003,0,0,0.4
+Schaefer 100,KNN,sub-003,1,1,0.8
+Schaefer 100,KNN,sub-004,0,0,0.0
+Schaefer 100,KNN,sub-004,1,1,0.6
+Schaefer 100,KNN,sub-006,0,0,0.4
+Schaefer 100,KNN,sub-006,1,1,0.8
+Schaefer 100,KNN,sub-009,0,0,0.2
+Schaefer 100,KNN,sub-009,1,0,0.2
+Schaefer 100,KNN,sub-010,0,0,0.4
+Schaefer 100,KNN,sub-010,1,1,1.0
+Schaefer 100,KNN,sub-011,0,1,0.6
+Schaefer 100,KNN,sub-011,1,1,0.8
+Schaefer 100,KNN,sub-012,0,0,0.4
+Schaefer 100,KNN,sub-012,1,1,0.8
+Schaefer 100,KNN,sub-013,0,0,0.4
+Schaefer 100,KNN,sub-013,1,1,0.8
+Schaefer 100,KNN,sub-015,0,1,0.6
+Schaefer 100,KNN,sub-015,1,1,1.0
+Schaefer 100,KNN,sub-017,0,0,0.4
+Schaefer 100,KNN,sub-017,1,1,1.0
+Schaefer 100,KNN,sub-018,0,0,0.4
+Schaefer 100,KNN,sub-018,1,1,0.8
+Schaefer 100,KNN,sub-019,0,0,0.4
+Schaefer 100,KNN,sub-019,1,1,1.0
+Schaefer 100,KNN,sub-020,0,0,0.4
+Schaefer 100,KNN,sub-020,1,0,0.4
+Schaefer 400,Logistic Regression,sub-001,0,0,0.18673141300678253
+Schaefer 400,Logistic Regression,sub-001,1,1,0.8456527590751648
+Schaefer 400,Logistic Regression,sub-002,0,0,0.05259853973984718
+Schaefer 400,Logistic Regression,sub-002,1,1,0.5571368932723999
+Schaefer 400,Logistic Regression,sub-003,0,0,3.3121684329452183e-19
+Schaefer 400,Logistic Regression,sub-003,1,1,1.0
+Schaefer 400,Logistic Regression,sub-004,0,0,0.20252084732055664
+Schaefer 400,Logistic Regression,sub-004,1,1,0.6882554292678833
+Schaefer 400,Logistic Regression,sub-006,0,0,0.1291162222623825
+Schaefer 400,Logistic Regression,sub-006,1,1,0.7529867887496948
+Schaefer 400,Logistic Regression,sub-009,0,0,0.0
+Schaefer 400,Logistic Regression,sub-009,1,0,2.6974887870398624e-22
+Schaefer 400,Logistic Regression,sub-010,0,1,0.9999998807907104
+Schaefer 400,Logistic Regression,sub-010,1,1,1.0
+Schaefer 400,Logistic Regression,sub-011,0,0,1.7200845192633096e-08
+Schaefer 400,Logistic Regression,sub-011,1,0,1.895857764111497e-07
+Schaefer 400,Logistic Regression,sub-012,0,0,0.014012834057211876
+Schaefer 400,Logistic Regression,sub-012,1,1,1.0
+Schaefer 400,Logistic Regression,sub-013,0,0,0.36784064769744873
+Schaefer 400,Logistic Regression,sub-013,1,1,0.8659170866012573
+Schaefer 400,Logistic Regression,sub-015,0,1,1.0
+Schaefer 400,Logistic Regression,sub-015,1,1,1.0
+Schaefer 400,Logistic Regression,sub-017,0,0,0.05246608331799507
+Schaefer 400,Logistic Regression,sub-017,1,1,1.0
+Schaefer 400,Logistic Regression,sub-018,0,0,0.019514530897140503
+Schaefer 400,Logistic Regression,sub-018,1,1,0.9998681545257568
+Schaefer 400,Logistic Regression,sub-019,0,0,0.16225503385066986
+Schaefer 400,Logistic Regression,sub-019,1,1,0.9527928233146667
+Schaefer 400,Logistic Regression,sub-020,0,1,0.9997071623802185
+Schaefer 400,Logistic Regression,sub-020,1,0,0.12254895269870758
+Schaefer 400,SVM,sub-001,0,0,0.5212405462578074
+Schaefer 400,SVM,sub-001,1,1,0.5140519200788433
+Schaefer 400,SVM,sub-002,0,0,0.4697843424059954
+Schaefer 400,SVM,sub-002,1,0,0.4747218335836464
+Schaefer 400,SVM,sub-003,0,0,0.11564275406844271
+Schaefer 400,SVM,sub-003,1,1,0.8573838366009982
+Schaefer 400,SVM,sub-004,0,0,0.5
+Schaefer 400,SVM,sub-004,1,1,0.5
+Schaefer 400,SVM,sub-006,0,0,0.4862758595430725
+Schaefer 400,SVM,sub-006,1,1,0.48803059173635377
+Schaefer 400,SVM,sub-009,0,0,0.10572488988787777
+Schaefer 400,SVM,sub-009,1,0,0.22926018827184105
+Schaefer 400,SVM,sub-010,0,1,0.7012029678703011
+Schaefer 400,SVM,sub-010,1,1,0.9772782407853388
+Schaefer 400,SVM,sub-011,0,0,0.4139108747890617
+Schaefer 400,SVM,sub-011,1,0,0.4188849342622712
+Schaefer 400,SVM,sub-012,0,0,0.46021803594236876
+Schaefer 400,SVM,sub-012,1,1,0.6932598544492473
+Schaefer 400,SVM,sub-013,0,0,0.5
+Schaefer 400,SVM,sub-013,1,1,0.5
+Schaefer 400,SVM,sub-015,0,1,0.6716435091511567
+Schaefer 400,SVM,sub-015,1,1,0.9489279507083808
+Schaefer 400,SVM,sub-017,0,0,0.47212745150242735
+Schaefer 400,SVM,sub-017,1,1,0.9719375654091345
+Schaefer 400,SVM,sub-018,0,0,0.4715164528711826
+Schaefer 400,SVM,sub-018,1,1,0.5178600713778065
+Schaefer 400,SVM,sub-019,0,0,0.5
+Schaefer 400,SVM,sub-019,1,1,0.5
+Schaefer 400,SVM,sub-020,0,1,0.5346356576427025
+Schaefer 400,SVM,sub-020,1,0,0.4507930687084766
+Schaefer 400,Random Forest,sub-001,0,0,0.31333333333333335
+Schaefer 400,Random Forest,sub-001,1,1,0.5866666666666667
+Schaefer 400,Random Forest,sub-002,0,0,0.37333333333333335
+Schaefer 400,Random Forest,sub-002,1,1,0.5266666666666666
+Schaefer 400,Random Forest,sub-003,0,0,0.39666666666666667
+Schaefer 400,Random Forest,sub-003,1,1,0.54
+Schaefer 400,Random Forest,sub-004,0,0,0.35333333333333333
+Schaefer 400,Random Forest,sub-004,1,0,0.47333333333333333
+Schaefer 400,Random Forest,sub-006,0,0,0.39
+Schaefer 400,Random Forest,sub-006,1,1,0.6433333333333333
+Schaefer 400,Random Forest,sub-009,0,0,0.29333333333333333
+Schaefer 400,Random Forest,sub-009,1,0,0.39
+Schaefer 400,Random Forest,sub-010,0,1,0.5166666666666667
+Schaefer 400,Random Forest,sub-010,1,1,0.68
+Schaefer 400,Random Forest,sub-011,0,0,0.3933333333333333
+Schaefer 400,Random Forest,sub-011,1,1,0.5066666666666667
+Schaefer 400,Random Forest,sub-012,0,0,0.38
+Schaefer 400,Random Forest,sub-012,1,1,0.5566666666666666
+Schaefer 400,Random Forest,sub-013,0,1,0.5066666666666667
+Schaefer 400,Random Forest,sub-013,1,1,0.6166666666666667
+Schaefer 400,Random Forest,sub-015,0,1,0.51
+Schaefer 400,Random Forest,sub-015,1,1,0.6866666666666666
+Schaefer 400,Random Forest,sub-017,0,0,0.4166666666666667
+Schaefer 400,Random Forest,sub-017,1,1,0.6333333333333333
+Schaefer 400,Random Forest,sub-018,0,0,0.43333333333333335
+Schaefer 400,Random Forest,sub-018,1,1,0.6
+Schaefer 400,Random Forest,sub-019,0,0,0.4033333333333333
+Schaefer 400,Random Forest,sub-019,1,1,0.6666666666666666
+Schaefer 400,Random Forest,sub-020,0,1,0.5833333333333334
+Schaefer 400,Random Forest,sub-020,1,1,0.5866666666666667
+Schaefer 400,KNN,sub-001,0,0,0.4
+Schaefer 400,KNN,sub-001,1,1,0.8
+Schaefer 400,KNN,sub-002,0,0,0.4
+Schaefer 400,KNN,sub-002,1,1,0.6
+Schaefer 400,KNN,sub-003,0,1,0.6
+Schaefer 400,KNN,sub-003,1,1,0.8
+Schaefer 400,KNN,sub-004,0,0,0.4
+Schaefer 400,KNN,sub-004,1,1,0.8
+Schaefer 400,KNN,sub-006,0,0,0.4
+Schaefer 400,KNN,sub-006,1,1,0.6
+Schaefer 400,KNN,sub-009,0,1,0.6
+Schaefer 400,KNN,sub-009,1,1,0.6
+Schaefer 400,KNN,sub-010,0,1,0.6
+Schaefer 400,KNN,sub-010,1,1,1.0
+Schaefer 400,KNN,sub-011,0,1,0.8
+Schaefer 400,KNN,sub-011,1,1,0.8
+Schaefer 400,KNN,sub-012,0,1,0.6
+Schaefer 400,KNN,sub-012,1,1,0.8
+Schaefer 400,KNN,sub-013,0,1,0.6
+Schaefer 400,KNN,sub-013,1,1,0.8
+Schaefer 400,KNN,sub-015,0,1,0.8
+Schaefer 400,KNN,sub-015,1,1,0.8
+Schaefer 400,KNN,sub-017,0,0,0.4
+Schaefer 400,KNN,sub-017,1,1,1.0
+Schaefer 400,KNN,sub-018,0,1,0.8
+Schaefer 400,KNN,sub-018,1,1,0.8
+Schaefer 400,KNN,sub-019,0,1,0.6
+Schaefer 400,KNN,sub-019,1,1,0.8
+Schaefer 400,KNN,sub-020,0,1,0.6
+Schaefer 400,KNN,sub-020,1,0,0.4
+Raw Time Series,Logistic Regression,sub-001,0,0,0.2513570189476013
+Raw Time Series,Logistic Regression,sub-001,1,1,0.7209656238555908
+Raw Time Series,Logistic Regression,sub-002,0,0,0.455483078956604
+Raw Time Series,Logistic Regression,sub-002,1,1,0.5824102759361267
+Raw Time Series,Logistic Regression,sub-003,0,0,0.34883129596710205
+Raw Time Series,Logistic Regression,sub-003,1,0,0.4643689692020416
+Raw Time Series,Logistic Regression,sub-004,0,1,0.541410505771637
+Raw Time Series,Logistic Regression,sub-004,1,1,0.782077968120575
+Raw Time Series,Logistic Regression,sub-006,0,1,0.7112665772438049
+Raw Time Series,Logistic Regression,sub-006,1,1,0.7476300597190857
+Raw Time Series,Logistic Regression,sub-009,0,1,0.6646174788475037
+Raw Time Series,Logistic Regression,sub-009,1,1,0.509730339050293
+Raw Time Series,Logistic Regression,sub-010,0,0,0.35139405727386475
+Raw Time Series,Logistic Regression,sub-010,1,1,0.5527820587158203
+Raw Time Series,Logistic Regression,sub-011,0,1,0.668938398361206
+Raw Time Series,Logistic Regression,sub-011,1,0,0.40136027336120605
+Raw Time Series,Logistic Regression,sub-012,0,0,0.4858848750591278
+Raw Time Series,Logistic Regression,sub-012,1,1,0.8164942264556885
+Raw Time Series,Logistic Regression,sub-013,0,0,0.21821679174900055
+Raw Time Series,Logistic Regression,sub-013,1,0,0.030511008575558662
+Raw Time Series,Logistic Regression,sub-015,0,1,0.7657232284545898
+Raw Time Series,Logistic Regression,sub-015,1,1,0.7486234903335571
+Raw Time Series,Logistic Regression,sub-017,0,1,0.55265873670578
+Raw Time Series,Logistic Regression,sub-017,1,0,0.18857614696025848
+Raw Time Series,Logistic Regression,sub-018,0,0,0.29515931010246277
+Raw Time Series,Logistic Regression,sub-018,1,0,0.49216845631599426
+Raw Time Series,Logistic Regression,sub-019,0,0,0.15601733326911926
+Raw Time Series,Logistic Regression,sub-019,1,0,0.3105334937572479
+Raw Time Series,Logistic Regression,sub-020,0,1,0.519851803779602
+Raw Time Series,Logistic Regression,sub-020,1,0,0.3547334671020508
+Raw Time Series,SVM,sub-001,0,0,0.4686626100206453
+Raw Time Series,SVM,sub-001,1,1,0.483523028671825
+Raw Time Series,SVM,sub-002,0,0,0.5
+Raw Time Series,SVM,sub-002,1,0,0.5
+Raw Time Series,SVM,sub-003,0,1,0.5050516958247292
+Raw Time Series,SVM,sub-003,1,1,0.5
+Raw Time Series,SVM,sub-004,0,1,0.5
+Raw Time Series,SVM,sub-004,1,1,0.5
+Raw Time Series,SVM,sub-006,0,1,0.5
+Raw Time Series,SVM,sub-006,1,1,0.5
+Raw Time Series,SVM,sub-009,0,1,0.5
+Raw Time Series,SVM,sub-009,1,1,0.5
+Raw Time Series,SVM,sub-010,0,0,0.5
+Raw Time Series,SVM,sub-010,1,1,0.49385558368762356
+Raw Time Series,SVM,sub-011,0,1,0.5
+Raw Time Series,SVM,sub-011,1,1,0.49452915289459576
+Raw Time Series,SVM,sub-012,0,1,0.5
+Raw Time Series,SVM,sub-012,1,1,0.5
+Raw Time Series,SVM,sub-013,0,0,0.49035920944477107
+Raw Time Series,SVM,sub-013,1,0,0.46316494803980945
+Raw Time Series,SVM,sub-015,0,1,0.5066848913289169
+Raw Time Series,SVM,sub-015,1,1,0.5051844511647828
+Raw Time Series,SVM,sub-017,0,1,0.5
+Raw Time Series,SVM,sub-017,1,0,0.5
+Raw Time Series,SVM,sub-018,0,0,0.5094529815435891
+Raw Time Series,SVM,sub-018,1,1,0.5145652098722062
+Raw Time Series,SVM,sub-019,0,0,0.5067704087715466
+Raw Time Series,SVM,sub-019,1,0,0.5
+Raw Time Series,SVM,sub-020,0,1,0.5112501010713812
+Raw Time Series,SVM,sub-020,1,0,0.5
+Raw Time Series,Random Forest,sub-001,0,0,0.37666666666666665
+Raw Time Series,Random Forest,sub-001,1,1,0.51
+Raw Time Series,Random Forest,sub-002,0,0,0.4066666666666667
+Raw Time Series,Random Forest,sub-002,1,0,0.46
+Raw Time Series,Random Forest,sub-003,0,0,0.44666666666666666
+Raw Time Series,Random Forest,sub-003,1,1,0.5066666666666667
+Raw Time Series,Random Forest,sub-004,0,0,0.44666666666666666
+Raw Time Series,Random Forest,sub-004,1,1,0.56
+Raw Time Series,Random Forest,sub-006,0,1,0.57
+Raw Time Series,Random Forest,sub-006,1,0,0.4866666666666667
+Raw Time Series,Random Forest,sub-009,0,0,0.4666666666666667
+Raw Time Series,Random Forest,sub-009,1,0,0.41333333333333333
+Raw Time Series,Random Forest,sub-010,0,0,0.4
+Raw Time Series,Random Forest,sub-010,1,1,0.5933333333333334
+Raw Time Series,Random Forest,sub-011,0,0,0.49
+Raw Time Series,Random Forest,sub-011,1,0,0.41333333333333333
+Raw Time Series,Random Forest,sub-012,0,0,0.49666666666666665
+Raw Time Series,Random Forest,sub-012,1,1,0.74
+Raw Time Series,Random Forest,sub-013,0,0,0.49666666666666665
+Raw Time Series,Random Forest,sub-013,1,0,0.27
+Raw Time Series,Random Forest,sub-015,0,1,0.58
+Raw Time Series,Random Forest,sub-015,1,1,0.6733333333333333
+Raw Time Series,Random Forest,sub-017,0,0,0.4166666666666667
+Raw Time Series,Random Forest,sub-017,1,0,0.3566666666666667
+Raw Time Series,Random Forest,sub-018,0,1,0.5033333333333333
+Raw Time Series,Random Forest,sub-018,1,1,0.56
+Raw Time Series,Random Forest,sub-019,0,0,0.4066666666666667
+Raw Time Series,Random Forest,sub-019,1,0,0.44333333333333336
+Raw Time Series,Random Forest,sub-020,0,0,0.43333333333333335
+Raw Time Series,Random Forest,sub-020,1,0,0.48333333333333334
+Raw Time Series,KNN,sub-001,0,1,0.6
+Raw Time Series,KNN,sub-001,1,0,0.2
+Raw Time Series,KNN,sub-002,0,0,0.4
+Raw Time Series,KNN,sub-002,1,0,0.4
+Raw Time Series,KNN,sub-003,0,0,0.0
+Raw Time Series,KNN,sub-003,1,0,0.0
+Raw Time Series,KNN,sub-004,0,0,0.4
+Raw Time Series,KNN,sub-004,1,1,0.6
+Raw Time Series,KNN,sub-006,0,0,0.4
+Raw Time Series,KNN,sub-006,1,0,0.2
+Raw Time Series,KNN,sub-009,0,0,0.0
+Raw Time Series,KNN,sub-009,1,0,0.2
+Raw Time Series,KNN,sub-010,0,0,0.4
+Raw Time Series,KNN,sub-010,1,0,0.2
+Raw Time Series,KNN,sub-011,0,0,0.2
+Raw Time Series,KNN,sub-011,1,0,0.2
+Raw Time Series,KNN,sub-012,0,0,0.4
+Raw Time Series,KNN,sub-012,1,1,0.6
+Raw Time Series,KNN,sub-013,0,0,0.4
+Raw Time Series,KNN,sub-013,1,0,0.4
+Raw Time Series,KNN,sub-015,0,0,0.4
+Raw Time Series,KNN,sub-015,1,0,0.4
+Raw Time Series,KNN,sub-017,0,0,0.4
+Raw Time Series,KNN,sub-017,1,0,0.2
+Raw Time Series,KNN,sub-018,0,0,0.2
+Raw Time Series,KNN,sub-018,1,0,0.4
+Raw Time Series,KNN,sub-019,0,0,0.2
+Raw Time Series,KNN,sub-019,1,0,0.4
+Raw Time Series,KNN,sub-020,0,0,0.0
+Raw Time Series,KNN,sub-020,1,0,0.0
