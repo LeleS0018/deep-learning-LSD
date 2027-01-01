@@ -38,11 +38,6 @@ PROJECT_DIR = Path(__file__).resolve().parents[1]
 
 FC_DIR = PROJECT_DIR / "data" / "connectivity_matrices_ds003059"
 
-FC_DIR = (
-    PROJECT_DIR
-    / "data"
-    / "connectivity_matrices_ds003059"
-)
 
 # ============================================================
 # CONNECTIVITY FILE DIAGNOSTICS
@@ -121,12 +116,11 @@ atlas, fsaverage = load_brain_resources()
 # ============================================================
 
 @st.cache_data(ttl=3600)
-def load_connectivity_data(FC_DIR):
+def load_connectivity_data(data_dir):
 
     matrices = {}
 
-    for subject_dir in sorted(
-        FC_DIR.glob("sub-*")
+    for subject_dir in sorted(data_dir.glob("sub-*")
     ):
 
         subject = subject_dir.name
@@ -176,7 +170,7 @@ def load_connectivity_data(FC_DIR):
     return matrices
 
 
-connectivity_data = load_connectivity_data()
+connectivity_data = load_connectivity_data(FC_DIR)
 
 subjects = sorted(
     connectivity_data.keys()
