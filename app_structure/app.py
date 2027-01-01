@@ -92,7 +92,7 @@ with st.expander("Connectivity File Diagnostics", expanded=True):
                     )
 
 
-                    
+
 # ============================================================
 # 3. LOAD ATLAS AND SURFACES
 # ============================================================
@@ -120,8 +120,8 @@ atlas, fsaverage = load_brain_resources()
 # 4. LOAD CONNECTIVITY MATRICES
 # ============================================================
 
-@st.cache_data
-def load_connectivity_data():
+@st.cache_data(ttl=3600)
+def load_connectivity_data(FC_DIR):
 
     matrices = {}
 
