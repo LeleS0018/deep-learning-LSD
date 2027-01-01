@@ -11,9 +11,9 @@ To navigate throughout the project, I recommand you to start with the overview p
 ## Research Questions ##
 These research questions are meant to be exploratory and the main goal is to explore analytical tools (machine and deep learning) applied to fMRI data.
 
-- **Question 1** : Which fMRI-derived representation is most informative for classifying LSD and placebo conditions: regional BOLD time series, seven-network functional connectivity, or connectivity matrices derived from 100- and 400-region parcellations?
+- **Question 1**: Which fMRI-derived representation is most informative for classifying LSD and placebo conditions: regional BOLD time series, seven-network functional connectivity, or connectivity matrices derived from 100- and 400-region parcellations?
 - **Question 2**: Can deep learning models outperform traditional machine learning models in classifying LSD and placebo conditions
-- **Question 3** : How does functional brain connectivity differ between LSD and placebo conditions at individual, regional, and large-scale network levels?
+- **Question 3**: How does functional brain connectivity differ between LSD and placebo conditions at individual, regional, and large-scale network levels?
 
 ## Dataset and Methods ##
 The analyses use publicly available neuroimaging data from OpenNeuro ds003059, associated with Carhart-Harris et al. (2016), including 15 participants with separate LSD and placebo fMRI scans. Three complementary approaches are implemented:
