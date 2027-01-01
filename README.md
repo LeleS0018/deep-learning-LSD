@@ -17,9 +17,9 @@ These research questions are meant to be exploratory and the main goal is to exp
 
 ## Dataset and Methods ##
 The analyses use publicly available neuroimaging data from OpenNeuro ds003059, associated with Carhart-Harris et al. (2016), including 15 participants with separate LSD and placebo fMRI scans. Three complementary approaches are implemented:
-- Machine Learning: Logistic Regression, Support Vector Machine, Random Forest, and K-Nearest Neighbors applied to regional BOLD time series and functional connectivity representations.
-- Deep Learning: Long Short-Term Memory (LSTM), Convolutional Neural Networks (CNN), and Graph Neural Networks (GNN).
-- Functional Connectivity: Regional and network-level comparisons using the Schaefer cortical parcellation and seven Yeo networks, including exploratory statistical analyses and brain visualizations.
+- **Machine Learning**: Logistic Regression, Support Vector Machine, Random Forest, and K-Nearest Neighbors applied to regional BOLD time series and functional connectivity representations.
+- **Deep Learning**: Long Short-Term Memory (LSTM), Convolutional Neural Networks (CNN), and Graph Neural Networks (GNN).
+- **Functional Connectivity**: Regional and network-level comparisons using the Schaefer cortical parcellation and seven Yeo networks, including exploratory statistical analyses and brain visualizations.
 
 #### Reference for the dataset ####
 Robin Carhart-Harris et al. (2020). Neural correlates of the LSD experience revealed by multimodal neuroimaging. OpenNeuro. [Dataset] doi: 10.18112/openneuro.ds003059.v1.0.0
