@@ -1,6 +1,10 @@
 ## An Exploratory fMRI Analysis Using Machine Learning and Deep Learning ##
+<img width="1681" height="1137" alt="image" src="https://github.com/user-attachments/assets/70728e9a-0880-4dd3-aab3-3c3f944fdf19" />
+
 
 This is my independent research project exploring the effects of lysergic acid diethylamide (LSD) on functional brain organization.
+
+Link to the Streamlit Application : https://deep-learning-lsd-9kvo4rsaketrmnsrbueq9e.streamlit.app/
 
 To navigate throughout the project, I recommand you to start with the overview page, which provides a summary of the project and the main research questions. In the meantime, this page provides an interactive visualization offunctional connectivity differences between LSD and placebo conditions! Connectivity changes are examined using the Schaefer 100-region cortical parcellation. The analysis focuses on regional differences in functional connectivity rather than changes in regional BOLD activity.
 
