@@ -40,55 +40,6 @@ FC_DIR = PROJECT_DIR / "data" / "connectivity_matrices_ds003059"
 
 
 # ============================================================
-# CONNECTIVITY FILE DIAGNOSTICS
-# ============================================================
-
-with st.expander("Connectivity File Diagnostics", expanded=True):
-
-    for subject_dir in sorted(FC_DIR.glob("sub-*"))[:3]:
-
-        subject = subject_dir.name
-
-        st.write(f"### {subject}")
-
-        for condition in ["LSD", "PLCB"]:
-
-            filename = (
-                f"{subject}_{condition}_"
-                "average_connectivitymatrix100.npy"
-            )
-
-            path = subject_dir / condition / filename
-
-            st.write(
-                f"{condition} file exists:",
-                path.exists()
-            )
-
-            if path.exists():
-
-                try:
-                    matrix = np.load(path)
-
-                    st.write(
-                        "Shape:",
-                        matrix.shape
-                    )
-
-                    st.write(
-                        "All finite:",
-                        np.isfinite(matrix).all()
-                    )
-
-                except Exception as error:
-
-                    st.error(
-                        f"Unable to load {filename}: {error}"
-                    )
-
-
-
-# ============================================================
 # 3. LOAD ATLAS AND SURFACES
 # ============================================================
 
