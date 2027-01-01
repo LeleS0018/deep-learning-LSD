@@ -1,4 +1,4 @@
-## Psychedelic deep learning project ##
+## An Exploratory fMRI Analysis Using Machine Learning and Deep Learning ##
 
 This is my independent research project exploring the effects of lysergic acid diethylamide (LSD) on functional brain organization.
 
