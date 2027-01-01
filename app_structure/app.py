@@ -44,30 +44,55 @@ FC_DIR = (
     / "connectivity_matrices_ds003059"
 )
 
-with st.expander("Deployment diagnostics", expanded=True):
+# ============================================================
+# CONNECTIVITY FILE DIAGNOSTICS
+# ============================================================
 
-    st.write("Project directory:", PROJECT_DIR)
-    st.write("Connectivity directory:", FC_DIR)
+with st.expander("Connectivity File Diagnostics", expanded=True):
 
-    st.write(
-        "Directory exists:",
-        FC_DIR.exists()
-    )
+    for subject_dir in sorted(FC_DIR.glob("sub-*"))[:3]:
 
-    if FC_DIR.exists():
+        subject = subject_dir.name
 
-        subject_dirs = list(
-            FC_DIR.glob("sub-*")
-        )
+        st.write(f"### {subject}")
 
-        st.write(
-            "Participant directories:",
-            len(subject_dirs)
-        )
+        for condition in ["LSD", "PLCB"]:
 
-        files_100 = list(
-            FC_DIR.rglob("*connectivitymatrix100.npy")
-        )
+            filename = (
+                f"{subject}_{condition}_"
+                "average_connectivitymatrix100.npy"
+            )
+
+            path = subject_dir / condition / filename
+
+            st.write(
+                f"{condition} file exists:",
+                path.exists()
+            )
+
+            if path.exists():
+
+                try:
+                    matrix = np.load(path)
+
+                    st.write(
+                        "Shape:",
+                        matrix.shape
+                    )
+
+                    st.write(
+                        "All finite:",
+                        np.isfinite(matrix).all()
+                    )
+
+                except Exception as error:
+
+                    st.error(
+                        f"Unable to load {filename}: {error}"
+                    )
+
+
+                    
 # ============================================================
 # 3. LOAD ATLAS AND SURFACES
 # ============================================================
