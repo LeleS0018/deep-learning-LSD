@@ -34,10 +34,9 @@ st.divider()
 # 2. PATHS
 # ============================================================
 
-PROJECT_DIR = Path(
-    r"C:\Users\Leandre Sabourin\Music\Desktop"
-    r"\Projet VSCode\deep-learning-LSD"
-)
+PROJECT_DIR = Path(__file__).resolve().parents[1]
+
+FC_DIR = PROJECT_DIR / "data" / "connectivity_matrices_ds003059"
 
 FC_DIR = (
     PROJECT_DIR
@@ -45,7 +44,30 @@ FC_DIR = (
     / "connectivity_matrices_ds003059"
 )
 
+with st.expander("Deployment diagnostics", expanded=True):
 
+    st.write("Project directory:", PROJECT_DIR)
+    st.write("Connectivity directory:", FC_DIR)
+
+    st.write(
+        "Directory exists:",
+        FC_DIR.exists()
+    )
+
+    if FC_DIR.exists():
+
+        subject_dirs = list(
+            FC_DIR.glob("sub-*")
+        )
+
+        st.write(
+            "Participant directories:",
+            len(subject_dirs)
+        )
+
+        files_100 = list(
+            FC_DIR.rglob("*connectivitymatrix100.npy")
+        )
 # ============================================================
 # 3. LOAD ATLAS AND SURFACES
 # ============================================================
