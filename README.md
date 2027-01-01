@@ -21,7 +21,7 @@ The analyses use publicly available neuroimaging data from OpenNeuro ds003059, a
 - Deep Learning: Long Short-Term Memory (LSTM), Convolutional Neural Networks (CNN), and Graph Neural Networks (GNN).
 - Functional Connectivity: Regional and network-level comparisons using the Schaefer cortical parcellation and seven Yeo networks, including exploratory statistical analyses and brain visualizations.
 
-## Reference for the dataset ##
+#### Reference for the dataset ####
 Robin Carhart-Harris et al. (2020). Neural correlates of the LSD experience revealed by multimodal neuroimaging. OpenNeuro. [Dataset] doi: 10.18112/openneuro.ds003059.v1.0.0
 
 ## Streamlit Application ##
